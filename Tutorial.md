@@ -27,7 +27,7 @@ t.Friendships.Create(screen_name => "lambdalice");
 ```
 
 View your home timeline.
-Most of CoreTweet's methods returning IEnumerale<T>, you can use LINQ methods to filter it.
+Most of CoreTweet's methods returning IEnumerale\<T\>, you can use LINQ methods to filter it.
 ```csharp
 foreach(var status in t.Statuses.HomeTimeline(count => 50).Where(x => x.Text.Length > 60))
     Console.WriteLine("long tweet by {0}: {1}", status.User.ScreenName, status.Text);
