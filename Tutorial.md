@@ -16,6 +16,7 @@ var t = OAuth.GetTokens("PINCODE", s);
 ```
 
 Your first tweet.
+
 In CoreTweet, you can specify parameters using lambda expressions.
 ```csharp
 t.Statuses.Update(status => "hello");
@@ -27,6 +28,7 @@ t.Friendships.Create(screen_name => "lambdalice");
 ```
 
 View your home timeline.
+
 Most of CoreTweet's methods returning IEnumerale\<T\>, you can use LINQ methods to filter it.
 ```csharp
 foreach(var status in t.Statuses.HomeTimeline(count => 50).Where(x => x.Text.Length > 60))
