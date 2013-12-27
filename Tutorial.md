@@ -71,8 +71,7 @@ foreach(var m in t.Streaming.StartStream(StreamingType.User))
 Use StreamingParameters to receive a filtered stream.
 ```csharp
 foreach(var m in t.Stream.StartStream(StreamingType.Filter, new StreamingParameters(track => "tea"))
-                    .Where(x => x is StatusMessage)
-                    .Cast<StatusMessage>()
+                    .OfType<StatusMessage>()
                     .Select(x => x.Status)
                     .Take(10))
     Console.WriteLine("about tea by {0}: {1}", x.User.ScreenName, x,Text);
