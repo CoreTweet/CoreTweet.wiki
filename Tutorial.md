@@ -70,9 +70,25 @@ foreach(var m in t.Streaming.StartStream(StreamingType.User))
 
 Use StreamingParameters to receive a filtered stream.
 ```csharp
-foreach(var m in t.Stream.StartStream(StreamingType.Filter, new StreamingParameters(track => "tea"))
+foreach(var m in t.Streaming.StartStream(StreamingType.Filter, new StreamingParameters(track => "tea"))
                     .OfType<StatusMessage>()
                     .Select(x => x.Status)
                     .Take(10))
-    Console.WriteLine("about tea by {0}: {1}", x.User.ScreenName, x,Text);
+    Console.WriteLine("about tea by {0}: {1}", x.User.ScreenName, x.Text);
+```
+
+説明文は頼んだ
+```csharp
+var stream = t.Streaming.StartObservableStream(new StreamingParameters(), StreamingType.User);
+
+stream.OfType<FriendsMessage>()
+    .Subscribe(x => Console.WriteLine("your friends: " + string.Join(", ", x)));
+
+stream.OfType<StatusMessage>()
+    .Subscribe(x => Console.WriteLine("{0}: {1}", x.Status.User.ScreenName, x.Status.Text));
+
+var disposable = stream.Connect();
+
+await Task.Delay(30 * 1000);
+disposable.Dispose();
 ```
