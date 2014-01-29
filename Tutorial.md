@@ -77,9 +77,9 @@ foreach(var m in t.Streaming.StartStream(StreamingType.Filter, new StreamingPara
     Console.WriteLine("about tea by {0}: {1}", x.User.ScreenName, x.Text);
 ```
 
-説明文は頼んだ
+You can use streaming API with also Reactive Extensions.
 ```csharp
-var stream = t.Streaming.StartObservableStream(new StreamingParameters(), StreamingType.User);
+var stream = t.Streaming.StartObservableStream(new StreamingParameters(), StreamingType.User).Publish();
 
 stream.OfType<FriendsMessage>()
     .Subscribe(x => Console.WriteLine("your friends: " + string.Join(", ", x)));
