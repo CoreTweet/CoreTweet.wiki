@@ -79,7 +79,7 @@ foreach(var m in t.Streaming.StartStream(StreamingType.Filter, new StreamingPara
 
 You can use streaming API with also Reactive Extensions.
 ```csharp
-var stream = t.Streaming.StartObservableStream(new StreamingParameters(), StreamingType.User).Publish();
+var stream = t.Streaming.StartObservableStream(StreamingType.User).Publish();
 
 stream.OfType<FriendsMessage>()
     .Subscribe(x => Console.WriteLine("your friends: " + string.Join(", ", x)));
