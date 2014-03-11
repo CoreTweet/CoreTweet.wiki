@@ -12,7 +12,7 @@ Console.WriteLine("access here: {0}", s.AuthorizeUri);
 
 Get and submit a pin code to get a oauth token.
 ```csharp
-var t = OAuth.GetTokens("PINCODE", s);
+var t = s.GetTokens("PINCODE");
 ```
 
 Your first tweet.
