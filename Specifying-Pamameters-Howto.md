@@ -2,7 +2,7 @@ WARNING: this page is for **the upcoming release of CoreTweet**. Not for the lat
 
 Recently you've used ```params Expression<Func<string, object>>``` to specify parameters for using CoreTweet's  methods.
 Now, especially for F# users, there is a good news.
-You can also use anonymous-type object, IDictionary<string, object>, and **your own class**!
+You can also use anonymous-type object, IDictionary\<string, object\>, and **your own class**!
 
 ## Using anonymous type howto
 
@@ -11,7 +11,7 @@ It is very easy; just write like this:
 ```csharp
 tokens.Statuses.Update(new { status = "hello" });
 ```
-## Using ID<string, object> howto
+## Using ID\<string, object\> howto
 
 haha not so difficult:
 
