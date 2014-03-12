@@ -77,7 +77,7 @@ foreach(var m in t.Streaming.StartStream(StreamingType.Filter, new StreamingPara
     Console.WriteLine("about tea by {0}: {1}", x.User.ScreenName, x.Text);
 ```
 
-You can use streaming API with also Reactive Extensions.
+You can also use streaming API with Reactive Extensions.
 ```csharp
 var stream = t.Streaming.StartObservableStream(StreamingType.User).Publish();
 
