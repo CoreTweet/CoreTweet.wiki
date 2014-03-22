@@ -1,5 +1,3 @@
-WARNING: this page is for **the upcoming release of CoreTweet**. Not for the latest version v0.1-8.
-
 Recently you've used ```params Expression<Func<string, object>>``` to specify parameters for using CoreTweet's  methods.
 Now, especially for F# users, there is a good news.
 You can also use anonymous-type object, IDictionary\<string, object\>, and **your own class**!
@@ -34,7 +32,7 @@ public class Tweet
     public string Status { get; set; }
 
     [TwitterParameter("in_reply_to_status_id")]
-    public long InReplyToStatusId { get; set; }
+    public long? InReplyToStatusId { get; set; }
 }
 ```
 
@@ -44,4 +42,12 @@ var t = new Tweet(){ Status = "hello" };
 tokens.Statuses.Update(t);
 ```
 
-When the field or property has the default value of its type (value type: 0, other: null), it will be ignored.
+When the field or property is null, it will be ignored.
+You can specify the default value of parameters.
+
+```csharp
+[TwitterParameter("include_entities", true)]
+public bool? IncludeEntities { get; set; }
+```
+
+This only works when the value is set to ```false```.
