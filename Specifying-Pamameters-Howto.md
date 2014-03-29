@@ -35,7 +35,30 @@ Using TwitterParameter(s) Attribute allows you to use your own class as paramete
 ```csharp
 [TwitterParameters]
 public class Tweet
+{
+    [TwitterParameter("status")]
+    public string Status { get; set; }
+
+    [TwitterParameter("in_reply_to_status_id")]
+    public long? InReplyToStatusId { get; set; }
+}
 ```
+
+You can use it like:
+
+```csharp
+var t = new Tweet(){ Status = "hello" };
+tokens.Statuses.Update(t);
+```
+
+When the field or property is null, it will be ignored. You can specify the default value of parameters.
+
+```csharp
+[TwitterParameter("include_entities", true)]
+public bool? IncludeEntities { get; set; }
+```
+
+This only works when the value is set to false.
 
 ## Performance
 
