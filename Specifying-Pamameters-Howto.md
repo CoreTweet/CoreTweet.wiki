@@ -35,6 +35,7 @@ Using TwitterParameter(s) Attribute allows you to use your own class as paramete
 ```csharp
 [TwitterParameters]
 public class Tweet
+```
 
 ## Performance
 
