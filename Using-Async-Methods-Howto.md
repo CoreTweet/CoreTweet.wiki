@@ -1,4 +1,4 @@
-CoreTweet provides Async methods, which returns ```Task<T>```.
+CoreTweet provides Async methods, which return ```Task<T>```.
 
 You can use these very easily:
 
@@ -8,7 +8,7 @@ foreach(var status in await t.Statuses.HomeTimelineAsync(count => 10))
 ```
 
 Do you want to cancel your request?
-As soon as you cancel, CoreTweet stop your request:
+As soon as you cancel, CoreTweet will stop your request:
 
 ```csharp
 var tokenSource = new CancellationTokenSource();
