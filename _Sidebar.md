@@ -1,4 +1,4 @@
-Use CoreTweet by step by step
+Tutorial
 ----
 
 * [Authentication](https://github.com/CoreTweet/CoreTweet/wiki/Authentication)
