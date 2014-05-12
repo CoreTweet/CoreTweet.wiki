@@ -40,7 +40,7 @@ string pin = Console.ReadLine();
 
 Have you already got a PIN code? Finally, call ```OAuth.GetTokens``` to get your tokens.
 
-```
+```csharp
 Tokens tokens = OAuth.GetTokens(session, pin);
 
 // you can write like this:
