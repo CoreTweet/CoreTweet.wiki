@@ -12,6 +12,8 @@ If you are looking for a documentation, it is available on [our website](http://
 
 * [Authentication](https://github.com/CoreTweet/CoreTweet/wiki/Authentication)
 
+* [REST APIs](https://github.com/CoreTweet/CoreTweet/wiki/Using-REST-APIs)
+
 will be added...
 
 ## How-tos
