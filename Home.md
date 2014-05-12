@@ -8,7 +8,7 @@ If you are looking for a documentation, it is available on [our website](http://
 
 ## Tutorials
 
-* [Quick Tutorial](https://github.com/CoreTweet/CoreTweet/wiki/Quick-Tutorial)
+* [Quick Tutorial](https://github.com/CoreTweet/CoreTweet/wiki/Quick-Tutorial) ([日本語](https://github.com/CoreTweet/CoreTweet/wiki/%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF-%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB))
 
 * [Authentication](https://github.com/CoreTweet/CoreTweet/wiki/Authentication)
 
