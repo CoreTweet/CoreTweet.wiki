@@ -5,6 +5,7 @@ If you are looking for a documentation, it is available on [our website](http://
 ## Introductions
 
 * [Why CoreTweet?](https://github.com/CoreTweet/CoreTweet/wiki/Why-CoreTweet%3F)
+* [Differences in each platforms](https://github.com/CoreTweet/CoreTweet/wiki/Differences-in-each-platforms) ([日本語](https://github.com/CoreTweet/CoreTweet/wiki/%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%81%94%E3%81%A8%E3%81%AE%E5%B7%AE%E7%95%B0))
 
 ## Tutorials
 
