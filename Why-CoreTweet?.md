@@ -1,8 +1,8 @@
-I like to tell you why you should use CoreTweet!
+# Why you should use CoreTweet!
 
 ## This library is actively maintained
 
-You should know that [Twitterizer is dead](https://github.com/Twitterizer/Twitterizer/blob/develop/README.mediawiki), and [TweetSharp is not maintained since Oct. 2013](https://github.com/danielcrenna/tweetsharp/blob/master/README.md).
+You know that [Twitterizer is dead](https://github.com/Twitterizer/Twitterizer/blob/develop/README.mediawiki), and [TweetSharp is not maintained since Oct. 2013](https://github.com/danielcrenna/tweetsharp/blob/master/README.md).
 
 [LinqToTwitter](http://linqtotwitter.codeplex.com/) is a good library. I like it but I think it is hard to use for me.
 
@@ -42,11 +42,11 @@ Parameter specifying is very easy to write.
 tokens.Statuses.Update(status => "text");
 ```
 
-For do this, IntelliSense helps you specifying parameters.
+And IntelliSense helps you specifying parameters.
 
-![IntelliSense](http://i.imgur.com/6p8oeI6.png)
+![IntelliSense](http://i.imgur.com/Au0mvYe.png)
 
-So you don't have to learn about CoreTweet's API; just learn about Twitter's API.
+So **you don't have to learn about CoreTweet's API; just learn about Twitter's API**.
 
 ## This library works everywhere
 
@@ -54,4 +54,4 @@ We currently support .NET 3.5 ~ 4.5, Mono 2.10 and above, and Windows 8 store ap
 
 And we are going to support Windows Phone 8, Xamarin.Android/iOS, Sliverlight 5.
 
-You can use CoreTweet in Windows, GNU/Linux, Mac OS X, Windows Phone, Android, iOS, and everywhere .NET runs.
+You can use CoreTweet in Windows, GNU/Linux, Mac OS X, Windows Phone, Android, iOS, and **everywhere .NET runs**.
