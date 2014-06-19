@@ -15,6 +15,7 @@ Here are lists of currently translated versions:
 ## Introductions
 
 * [Why CoreTweet?](https://github.com/CoreTweet/CoreTweet/wiki/Why-CoreTweet%3F)
+
 * [Differences in each platforms](https://github.com/CoreTweet/CoreTweet/wiki/Differences-in-each-platforms)
 
 ## Tutorials
