@@ -52,6 +52,4 @@ So **you don't have to learn about CoreTweet's API; just learn about Twitter's A
 
 We currently support .NET 3.5 ~ 4.5, Mono 2.10 and above, and Windows 8 store app.
 
-And we are going to support Windows Phone 8, Xamarin.Android/iOS, Sliverlight 5.
-
 You can use CoreTweet in Windows, GNU/Linux, Mac OS X, Windows Phone, Android, iOS, and **everywhere .NET runs**.
