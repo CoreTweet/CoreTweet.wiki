@@ -27,6 +27,6 @@ API のドキュメントは [ウェブサイト](http://coretweet.github.io/) �
 
 * [パラメータの指定方法](https://github.com/CoreTweet/CoreTweet/wiki/%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%AE%E6%8C%87%E5%AE%9A%E6%96%B9%E6%B3%95)
 
-* [App-only 認証の使い方](https://github.com/CoreTweet/CoreTweet/wiki/App-only-Authentication-Howto)（英語）
+* [App-only 認証の使い方](https://github.com/CoreTweet/CoreTweet/wiki/App-only-%E8%AA%8D%E8%A8%BC%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
 * [非同期メソッドを使う](https://github.com/CoreTweet/CoreTweet/wiki/Using-Async-Methods-Howto)（英語）
