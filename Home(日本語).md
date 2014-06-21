@@ -30,3 +30,5 @@ API のドキュメントは [ウェブサイト](http://coretweet.github.io/) �
 * [App-only 認証の使い方](https://github.com/CoreTweet/CoreTweet/wiki/App-only-%E8%AA%8D%E8%A8%BC%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
 * [非同期メソッドを使う](https://github.com/CoreTweet/CoreTweet/wiki/Using-Async-Methods-Howto)（英語）
+
+* [複数の画像をアップロードしてツイートする方法](https://github.com/CoreTweet/CoreTweet/wiki/%E8%A4%87%E6%95%B0%E3%81%AE%E7%94%BB%E5%83%8F%E3%82%92%E3%82%A2%E3%83%83%E3%83%97%E3%83%AD%E3%83%BC%E3%83%89%E3%81%97%E3%81%A6%E3%83%84%E3%82%A4%E3%83%BC%E3%83%88%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
