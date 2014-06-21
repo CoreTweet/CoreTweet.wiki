@@ -18,4 +18,3 @@ string bearer = apponly.BearerToken;
 
 // later
 var apponly2 = OAuth2Token.Create(consumerKey, consumerSecret, bearer);
-``` 
