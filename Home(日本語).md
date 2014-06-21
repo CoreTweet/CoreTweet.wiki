@@ -17,15 +17,15 @@ API のドキュメントは [ウェブサイト](http://coretweet.github.io/) �
 
 * [クイックチュートリアル](https://github.com/CoreTweet/CoreTweet/wiki/%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF-%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB)
 
-* [認証](https://github.com/CoreTweet/CoreTweet/wiki/Authentication)（英語）
+* [認証](https://github.com/CoreTweet/CoreTweet/wiki/%E8%AA%8D%E8%A8%BC)
 
-* [REST API を使う](https://github.com/CoreTweet/CoreTweet/wiki/Using-REST-APIs)（英語）
+* [REST API を使う](https://github.com/CoreTweet/CoreTweet/wiki/REST-API-%E3%82%92%E4%BD%BF%E3%81%86)
 
 今後、追加予定...
 
 ## ヒント
 
-* [パラメータの指定方法](https://github.com/CoreTweet/CoreTweet/wiki/Specifying-Pamameters-Howto)（英語）
+* [パラメータの指定方法](https://github.com/CoreTweet/CoreTweet/wiki/%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%AE%E6%8C%87%E5%AE%9A%E6%96%B9%E6%B3%95)
 
 * [App-only 認証の使い方](https://github.com/CoreTweet/CoreTweet/wiki/App-only-Authentication-Howto)（英語）
 
