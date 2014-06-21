@@ -24,7 +24,7 @@ To get access token/secret, visit ```OAuthSession.AuthorizeUri```.
 
 Example: Open in the default web browser
 ```csharp
-System.Diagnostics.Process.Start(session.AuthorizeUri);
+System.Diagnostics.Process.Start(session.AuthorizeUri.AbsoluteUri);
 ```
 
 After signing in, you will get a PIN code (7-digit number).
