@@ -6,10 +6,6 @@ If you are looking for a documentation, it is available on [our website](http://
 
 Translations are very very welcome.
 
-First, create "Home" page written in your language ( it should be named as, for example: "Home(English)" )
-
-Here are lists of currently translated versions:
-
 * [日本語 バージョンはこちら](https://github.com/CoreTweet/CoreTweet/wiki/Home(%E6%97%A5%E6%9C%AC%E8%AA%9E))
 
 ## Introductions
@@ -35,3 +31,5 @@ will be added...
 * [App-only Authentication](https://github.com/CoreTweet/CoreTweet/wiki/App-only-Authentication-Howto)
 
 * [Using Async Methods](https://github.com/CoreTweet/CoreTweet/wiki/Using-Async-Methods-Howto)
+
+* [Using Multiple Media Entities](https://github.com/CoreTweet/CoreTweet/wiki/Using-Multiple-Media-Entities-Howto)
