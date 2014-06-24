@@ -22,6 +22,8 @@ Translations are very very welcome.
 
 * [REST APIs](https://github.com/CoreTweet/CoreTweet/wiki/Using-REST-APIs)
 
+* [Streaming APIs](https://github.com/CoreTweet/CoreTweet/wiki/Using-Streaming-APIs)
+
 will be added...
 
 ## How-tos
