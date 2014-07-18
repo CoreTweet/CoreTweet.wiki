@@ -77,6 +77,8 @@ Finally, just ```Connect()```.
 Example code:
 
 ```csharp
+// using System.Reactive.Linq;
+
 var stream = t.Streaming.StartObservableStream(StreamingType.User).Publish();
 
 stream.OfType<FriendsMessage>()
