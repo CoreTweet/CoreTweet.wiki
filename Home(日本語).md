@@ -21,7 +21,7 @@ API のドキュメントは [ウェブサイト](http://coretweet.github.io/) �
 
 * [REST API を使う](https://github.com/CoreTweet/CoreTweet/wiki/REST-API-%E3%82%92%E4%BD%BF%E3%81%86)
 
-* [ストリーミング API を使う](https://github.com/CoreTweet/CoreTweet/wiki/Using-Streaming-APIs)（英語）
+* [ストリーミング API を使う](https://github.com/CoreTweet/CoreTweet/wiki/%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0-API-%E3%82%92%E4%BD%BF%E3%81%86)
 
 今後、追加予定...
 
