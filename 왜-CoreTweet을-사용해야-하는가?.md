@@ -46,6 +46,6 @@ tokens.Statuses.Update(status => "text");
 
 ## 어떤 환경에서도 사용할 수 있습니다.
 
-현재 .NET 3.5 ~ 4.5、 Mono 2.10 이상과 Windows 8 store app을 지원하고 있습니다.
+현재 .NET 3.5 ~ 4.5, Mono 2.10 이상과 Windows 8 store app을 지원하고 있습니다.
 
 CoreTweet은 Windows, GNU/Linux, Mac OS X, Windows Phone, Android, iOS 등 **.NET이 동작하는 어떠한 환경에서도 사용할 수 있습니다.**
