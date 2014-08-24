@@ -8,7 +8,7 @@ API 문서는 [웹사이트](http://coretweet.github.io/)에서 보실 수 있�
 
 ## 소개
 
-* [왜 CoreTweet 를 사용해야 하는가?]
+* [왜 CoreTweet을 사용해야 하는가?](https://github.com/CoreTweet/CoreTweet/wiki/%EC%99%9C-CoreTweet%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%95%BC-%ED%95%98%EB%8A%94%EA%B0%80%3F)
 * [각 플랫폼의 차이점]
 
 ## 튜토리얼
