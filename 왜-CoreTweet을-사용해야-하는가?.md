@@ -6,7 +6,7 @@
 
 그래서 우리들은 CoreTweet을 개발하고 있습니다.
 
-Twitter API의 변경에는 유연하게 대응합니다. Twitter가 새로운 API를 공개했을 때, 우리들은 그것을 빠르게 [구현합니다.](https://github.com/CoreTweet/CoreTweet/commit/564201594fb1e412554d0d5de8bd373f715899b2)
+Twitter API의 변경에 유연하게 대응합니다. Twitter가 새로운 API를 공개했을 때, 우리들은 그것을 빠르게 [구현합니다.](https://github.com/CoreTweet/CoreTweet/commit/564201594fb1e412554d0d5de8bd373f715899b2)
 
 ## 모던한 라이브러리입니다.
 
