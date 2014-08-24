@@ -7,6 +7,7 @@ If you are looking for a documentation, it is available on [our website](http://
 Translations are very very welcome.
 
 * [日本語 バージョンはこちら](https://github.com/CoreTweet/CoreTweet/wiki/Home(%E6%97%A5%E6%9C%AC%E8%AA%9E))
+* [한국어 버전은 여기](https://github.com/CoreTweet/CoreTweet/wiki/Home(%ED%95%9C%EA%B5%AD%EC%96%B4))
 
 ## Introductions
 
