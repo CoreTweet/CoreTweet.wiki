@@ -31,7 +31,7 @@ The type of ```StartStream``` is ```IEnumerable<StreamingMessage>```.
 	- [Status was deleted](https://dev.twitter.com/docs/streaming-apis/messages#Status_deletion_notices_delete)
 	- [DeleteMessage](http://coretweet.github.io/docs/classCoreTweet_1_1Streaming_1_1DeleteMessage.html)
 - DeleteDirectMessage
-	- DicectMessage was deleted
+	- DirectMessage was deleted
 	- [DeleteMessage](http://coretweet.github.io/docs/classCoreTweet_1_1Streaming_1_1DeleteMessage.html)
 - ScrubGeo
 	- [User requested to delete him/her location infomation](https://dev.twitter.com/docs/streaming-apis/messages#Location_deletion_notices_scrub_geo)
