@@ -98,7 +98,7 @@ foreach(var m in t.Streaming.StartStream(StreamingType.Filter, new StreamingPara
 CoreTweet supports [Reactive Extensions](https://rx.codeplex.com/) to receiving streaming messages, without in .NET Framework 3.5.
 You can use ```StartObservableStream``` instead of ```StartStream``` by adding ```CoreTweet.Streaming.Reactive``` to references.
 
-Using ```StartObservableStream``` is the same as using ```StartStream```, without the return type is ```IObservable<StreamingMessage>``` となります。
+Using ```StartObservableStream``` is the same as using ```StartStream```, except the return type is ```IObservable<StreamingMessage>```.
 You can disconnect the stream by calling ```Dispose()``` of a instance of ```IDisposable``` returned by ```Subscribe```.
 
 ## Sample Code ##
