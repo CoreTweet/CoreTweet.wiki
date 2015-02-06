@@ -25,6 +25,8 @@ Translations are very very welcome.
 
 * [Streaming APIs](https://github.com/CoreTweet/CoreTweet/wiki/Using-Streaming-APIs)
 
+* [TroubleShooting](https://github.com/CoreTweet/CoreTweet/wiki/TroubleShooting)
+
 will be added...
 
 ## How-tos
