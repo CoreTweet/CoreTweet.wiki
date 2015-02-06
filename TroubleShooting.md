@@ -1,3 +1,13 @@
+## How to use CoreTweet APIs?
+
+Since CoreTweet API is a map of Twitter API, you should read [Twitter API Documentation](https://dev.twitter.com/overview/documentation) to use CoreTweet.
+
+For example, when you want to request [GET statuses/home_timeline](https://dev.twitter.com/rest/reference/get/statuses/home_timeline), just call [Tokens.Statuses.HomeTimeline](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Statuses.html#a3e917ac55bdae5ff6e3d03cc021e0e95).
+
+And when you want to specify parameters such as ```count```, just write like ```Tokens.Statuses.HomeTimeline(count => 30)``` or [its kind](https://github.com/CoreTweet/CoreTweet/wiki/Specifying-Pamameters-Howto).
+
+**You don't have to learn CoreTweet's API; just learn Twitter's API.**
+
 ## (401) Unauthorized
 
 ### Is your OAuth token/secret and access token/secret correct?
