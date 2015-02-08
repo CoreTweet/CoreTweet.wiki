@@ -74,7 +74,7 @@ foreach(var m in t.Streaming.StartStream(StreamingType.Filter, new StreamingPara
                     .OfType<StatusMessage>()
                     .Select(x => x.Status)
                     .Take(10))
-    Console.WriteLine("about tea by {0}: {1}", x.User.ScreenName, x.Text);
+    Console.WriteLine("about tea by {0}: {1}", m.User.ScreenName, m.Text);
 ```
 
 You can also use streaming API with Reactive Extensions.
