@@ -1,14 +1,13 @@
 # Platforms where CoreTweet works
-CoreTweet supports .NET 3.5 ~ 4.5, and we also provides assemblies for Windows 8 Store App and Windows Phone 8.
+CoreTweet supports .NET 3.5 ~ 4.5, and we also provides assemblies for Windows 8.1 Store App and Windows Phone 8.
 
 This is a structure of the NuGet package:
 - net35 (.NET Framework 3.5)
 - net40 (.NET Framework 4.0)
 - net45 (.NET Framework 4.5)
-- portable-net4+sl5+wp8+win8+wpa81+MonoAndroid+MonoTouch (contains set of common APIs between these platforms: some functions won't works by itself)
-- portable-net45+MonoAndroid+MonoTouch (Xamarin, as same as net45)
+- portable-net4+sl5+wp8+win8+wpa81+MonoAndroid+MonoTouch+Xamarin.iOS (contains set of common APIs between these platforms: some functions won't works by itself)
+- portable-net45+MonoAndroid+MonoTouch+Xamarin.iOS (Xamarin, as same as net45)
 - portable-win81+wpa81 (Universal Apps - Windows 8.1 / Windows Phone 8.1)
-- win8 (Windows 8)
 - wp8 (Windows Phone 8 Silverlight)
 
 Because Silverlight requires proxy, CoreTweet doesn't work on it.
@@ -31,10 +30,10 @@ Because of restrictions of each platforms, there are differences of behavior.
 - When timeout happens, ```System.TimeoutException``` will be throwed instead of ```System.Net.WebException```
 - You can't use ```System.IO.FileInfo``` as a parameter.
 
-# Windows 8 / 8.1, Windows Phone 8.1
-- On Windows 8, ```System.Net.Http.HttpClient``` will be used. On Universal Apps, ```Windows.Web.Http.HttpClient``` is used instead,
+# 8.1, Windows Phone 8.1
+- ```System.Net.Http.HttpClient``` will be used,
 - When timeout happens, ```System.Net.WebException``` will be throwed instead of ```System.TimeoutException```
-- When CoreTweet failed to parse an error as ```TwitterException```,  ```System.Net.Http.HttpRequestException``` or ```System.Exception``` will be throwed
+- When CoreTweet failed to parse an error as ```TwitterException```,  ```System.Net.Http.HttpRequestException``` will be throwed
 - You can use ```Windows.Storage.Streams.IBuffer```, ```IInputStreamReference``` and ```IInputStream``` as a parameter.
 
 # Windows Phone 8 Silverlight
