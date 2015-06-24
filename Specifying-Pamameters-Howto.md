@@ -1,3 +1,5 @@
+**UPDATE: C#'s native optional parameters are now available, so it is the fastest way.**
+
 You can use ```params Expression<Func<string, object>>[]```, anonymous-type object, IDictionary\<string, object\>, and your own class.
 
 ## Using ```params  Expression<Func<string, object>>[]```
