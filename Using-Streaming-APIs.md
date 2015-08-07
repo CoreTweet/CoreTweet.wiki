@@ -1,29 +1,15 @@
 # Start Streaming API #
-You can connect to the streaming API by ```Tokens.Streaming.StartStream```.
-
-## *type* parameter ##
-Specify [StreamingType](http://coretweet.github.io/docs/namespaceCoreTweet_1_1Streaming.html#a8c5eb73c0291bd14af419ba8318ccbf7) enumerator to specify the Streaming API to use.
-Each of enumerator values correspond to following APIs:
+You can connect to the streaming API by `Tokens.Streaming`.
+[StreamingApi](http://coretweet.github.io/docs/classCoreTweet_1_1Streaming_1_1StreamingApi.html) class has methods corresponding to following APIs
 
 - User: [GET user](https://dev.twitter.com/docs/api/1.1/get/user)
 - Site: [GET site](https://dev.twitter.com/docs/api/1.1/get/site)
-- Filter: [POST statuses/filter](https://dev.twitter.com/docs/api/1.1/post/statuses/filter)（CoreTweet uses GET for this）
+- Filter: [POST statuses/filter](https://dev.twitter.com/docs/api/1.1/post/statuses/filter) (CoreTweet uses GET for this)
 - Sample: [GET statuses/sample](https://dev.twitter.com/docs/api/1.1/get/statuses/sample)
 - Firehose: [GET statuses/firehose](https://dev.twitter.com/docs/api/1.1/get/statuses/firehose)
 
-## *parameters* parameter ##
-To specify parameters in sending request, specify a instance of [StreamingParameters](http://coretweet.github.io/docs/classCoreTweet_1_1Streaming_1_1StreamingParameters.html).
-You can use it like:
-
-```csharp
-new StreamingParameters(track => "tea", locations => "-122.75,36.8,-121.75,37.8")
-```
-
-Instead of using ```Expression<Func<string, object>>``` like this, you can use ```IEnumerable<KeyValuePair<string, object>>``` or any types with using ```StreamingParameters.Create``` as parameters.
-See [Specifying Pamameters](https://github.com/CoreTweet/CoreTweet/wiki/Specifying-Pamameters-Howto) for more information.
-
 ## Receiving Messages ##
-The type of ```StartStream``` is ```IEnumerable<StreamingMessage>```.
+The type of each method is ```IEnumerable<StreamingMessage>```.
 ```StreamingMessage``` is the super class to represent a message received in streaming.
 ```MessageType``` property shows which type of message this is and can be cast this instance to.
 
@@ -87,18 +73,18 @@ This code outputs 10 tweets contains "tea", then disconnects.
 // using CoreTweet;
 // using CoreTweet.Streaming;
 
-foreach(var m in t.Streaming.StartStream(StreamingType.Filter, new StreamingParameters(track => "tea"))
+foreach(var m in t.Streaming.Filter(track: "tea")
             .OfType<StatusMessage>()
             .Select(x => x.Status)
             .Take(10))
-    Console.WriteLine("Tweets about tea {0}: {1}", x.User.ScreenName, x.Text);
+    Console.WriteLine("Tweets about tea {0}: {1}", m.User.ScreenName, m.Text);
 ```
 
 # Using Rx in streaming #
 CoreTweet supports [Reactive Extensions](https://rx.codeplex.com/) to receiving streaming messages, without in .NET Framework 3.5.
-You can use ```StartObservableStream``` instead of ```StartStream``` by adding ```CoreTweet.Streaming.Reactive``` to references.
+You can use Rx version methods by adding `CoreTweet.Streaming.Reactive` to references and adding `using CoreTweet.Streaming.Reactive;` to your code.
 
-Using ```StartObservableStream``` is the same as using ```StartStream```, except the return type is ```IObservable<StreamingMessage>```.
+Using Rx version is the same as using IE&lt;T&gt; version, except the return type is ```IObservable<StreamingMessage>```.
 You can disconnect the stream by calling ```Dispose()``` of a instance of ```IDisposable``` returned by ```Subscribe```.
 
 ## Sample Code ##
@@ -112,7 +98,7 @@ This code outputs following users and their tweet for 30 seconds, then disconnec
 // using CoreTweet.Streaming;
 // using CoreTweet.Streaming.Reactive;
 
-var stream = t.Streaming.StartObservableStream(StreamingType.User).Publish();
+var stream = t.Streaming.UserAsObservable().Publish();
 
 stream.OfType<FriendsMessage>()
     .Subscribe(x => Console.WriteLine("Following: " + string.Join(", ", x)));
