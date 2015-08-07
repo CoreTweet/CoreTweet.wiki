@@ -1,9 +1,5 @@
-# StartStream #
-```Tokens.Streaming.StartStream``` でストリーミング API に接続できます。
-
-## type 引数 ##
-ストリーミング API を [StreamingType](http://coretweet.github.io/docs/namespaceCoreTweet_1_1Streaming.html#a8c5eb73c0291bd14af419ba8318ccbf7) 列挙体の値で指定します。
-この列挙体の値はそれぞれ次の API に対応します。
+`Tokens.Streaming` からストリーミング API にアクセスすることができます。
+[StreamingApi](http://coretweet.github.io/docs/classCoreTweet_1_1Streaming_1_1StreamingApi.html) クラスのメソッドは以下の API に対応します。
 
 - User: [GET user](https://dev.twitter.com/docs/api/1.1/get/user)
 - Site: [GET site](https://dev.twitter.com/docs/api/1.1/get/site)
@@ -11,18 +7,8 @@
 - Sample: [GET statuses/sample](https://dev.twitter.com/docs/api/1.1/get/statuses/sample)
 - Firehose: [GET statuses/firehose](https://dev.twitter.com/docs/api/1.1/get/statuses/firehose)
 
-## parameters 引数 ##
-リクエストを送信するときにパラメータを指定したいなら、この引数に [StreamingParameters](http://coretweet.github.io/docs/classCoreTweet_1_1Streaming_1_1StreamingParameters.html) のインスタンスを指定しましょう。このようにパラメータを指定することが出来ます。
-
-```csharp
-new StreamingParameters(track => "茶", locations => "-122.75,36.8,-121.75,37.8")
-```
-
-また、このように ```Expression<Func<string, object>>``` を指定する以外にも、 ```IEnumerable<KeyValuePair<string, object>>``` をコンストラクタに渡したり、 ```StreamingParameters.Create``` で任意の型をパラメータとして使用できます。
-詳しくは[パラメーターの指定方法](https://github.com/CoreTweet/CoreTweet/wiki/%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%AE%E6%8C%87%E5%AE%9A%E6%96%B9%E6%B3%95)を参照してください。
-
 ## メッセージを処理する ##
-```StartStream``` の戻り値は ```IEnumerable<StreamingMessage>``` です。
+各メソッドの戻り値は ```IEnumerable<StreamingMessage>``` です。
 ```StreamingMessage``` はストリーミングで受信するメッセージを表す基底クラスです。
 ```MessageType``` プロパティでメッセージの種類を確認でき、メッセージのインスタンスを以下のクラスにキャストできることが保証されます。
 
@@ -86,18 +72,19 @@ new StreamingParameters(track => "茶", locations => "-122.75,36.8,-121.75,37.8"
 // using CoreTweet;
 // using CoreTweet.Streaming;
 
-foreach(var m in t.Streaming.StartStream(StreamingType.Filter, new StreamingParameters(track => "茶"))
+foreach(var m in t.Streaming.Filter(track: "茶")
             .OfType<StatusMessage>()
             .Select(x => x.Status)
             .Take(10))
-    Console.WriteLine("お茶についてのツイート {0}: {1}", x.User.ScreenName, x.Text);
+    Console.WriteLine("お茶についてのツイート {0}: {1}", m.User.ScreenName, m.Text);
 ```
 
-# StartObservableStream #
+# CoreTweet.Streaming.Reactive #
 .NET Framework 3.5 を除くすべてのプラットフォームにおいて [Reactive Extensions](https://rx.codeplex.com/) を用いたストリーミングの処理に対応しています。
-```CoreTweet.Streaming.Reactive``` を参照に加えることで、 ```StartStream``` の代わりに ```StartObservableStream``` を使用することが出来ます。
+`CoreTweet.Streaming.Reactive` を参照に加え、 `using CoreTweet.Streaming.Reactive;` をコードに追加することで Rx 版のメソッドを使用できます。
 
-```StartObservableStream``` の使い方は ```StartStream``` とまったく同じで、戻り値が ```IObservable<StreamingMessage>``` となります。
+Rx 版のメソッドは通常のストリーミング API のメソッド名に「AsObservable」がついたものです。
+戻り値は ```IObservable<StreamingMessage>``` となります。
 ```Subscribe``` 時に返される ```IDisposable``` の ```Dispose()``` を呼ぶことで切断することが出来ます。
 
 ## サンプルコード ##
@@ -111,7 +98,7 @@ foreach(var m in t.Streaming.StartStream(StreamingType.Filter, new StreamingPara
 // using CoreTweet.Streaming;
 // using CoreTweet.Streaming.Reactive;
 
-var stream = t.Streaming.StartObservableStream(StreamingType.User).Publish();
+var stream = t.Streaming.UserAsObservable().Publish();
 
 stream.OfType<FriendsMessage>()
     .Subscribe(x => Console.WriteLine("フォロー中: " + string.Join(", ", x)));
