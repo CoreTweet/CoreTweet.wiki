@@ -37,4 +37,4 @@ will be added...
 
 * [Using Async Methods](Using-Async-Methods-Howto)
 
-* [Using Multiple Media Entities](Using-Multiple-Media-Entities-Howto)
+* [Uploading Image and Video](Uploading-Image-and-Video-Howto)
