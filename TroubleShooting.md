@@ -6,7 +6,7 @@ For example, when you want to request [GET statuses/home_timeline](https://dev.t
 
 And when you want to specify parameters such as ```count```, just write like ```Tokens.Statuses.HomeTimeline(count => 30)``` or [its kind](https://github.com/CoreTweet/CoreTweet/wiki/Specifying-Pamameters-Howto).
 
-**You don't have to learn CoreTweet's API; just learn Twitter's API.**
+**You don't have to learn about CoreTweet's API; just learn about Twitter's API.**
 
 ## (401) Unauthorized
 
