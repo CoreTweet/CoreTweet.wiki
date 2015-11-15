@@ -35,7 +35,7 @@ Status s = await t.Statuses.UpdateAsync(
 
 # Tweet with Video
 
-Uploading video to tweet is similar uploading photos, except for using `Media.UploadChunked` instead.
+Uploading video to tweet is similar to uploading photos, except for using `Media.UploadChunked` instead.
 In addition, the `media` parameter only accepts `Stream`. If `Length` property of specified `Stream` is not available, you must assign the total bytes to `totalBytes` parameter.
 
 ```csharp
