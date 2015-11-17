@@ -1,12 +1,17 @@
-**UPDATE: C#'s native optional parameters are now available.**
+You can use C#'s optional parameter, ```params Expression<Func<string, object>>[]```, anonymous-type object, IDictionary\<string, object\>, and your own class.
 
-You can use ```params Expression<Func<string, object>>[]```, anonymous-type object, IDictionary\<string, object\>, and your own class.
-
-## Using ```params  Expression<Func<string, object>>[]```
+## Using optional parameter
 
 This is the standard way for specifying.
 
-Simplest, easiest, and might be faster than anonymous types and ```[TwitterParameters]``` classes.
+```csharp
+tokens.Statuses.Update("hello");
+tokens.Statuses.Update(status: "hello");
+```
+
+## Using ```params  Expression<Func<string, object>>[]```
+
+Simple, easy to write, and faster than anonymous types and ```[TwitterParameters]``` classes in most cases.
 
 ```csharp
 tokens.Statuses.Update(status => "hello");
@@ -21,7 +26,7 @@ tokens.Statuses.Update(new { status = "hello" });
 ```
 ## Using ID\<string, object\>
 
-haha not so difficult:
+not so difficult:
 
 ```csharp
 tokens.Statuses.Update(new Dictionary<string, object>()
@@ -64,9 +69,9 @@ This only works when the value is set to false.
 
 ## Performance
 
-ID\<string, object\> is the fastest way.
+ID\<string, object\> is the fastest way, and optional parameter comes second.
 
-```params Expression<Func<string, object>>``` is the best; easiest and not so slow.
+```params Expression<Func<string, object>>``` can be a good choice; easy and not so slow.
 
 Anonymous types are easy to write but a bit slow because of reflections.
 
