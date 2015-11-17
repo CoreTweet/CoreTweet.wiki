@@ -20,7 +20,7 @@ And when you want to specify parameters such as ```count```, just write like ```
 
 ## I've got some error.
 
-If you have got a ```TwitterException```, it means that you had done something wrong; if not, it can be an unknown bug and please submit an issue with...
+If you have got a ```TwitterException```, it means that you had done something wrong in most cases; if not, it can be an unknown bug and please submit an issue with...
 
 - the code or raw JSON data that reproduces the bug.
 - exact error messages.
