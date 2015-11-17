@@ -10,11 +10,11 @@ And when you want to specify parameters such as ```count```, just write like ```
 
 ### How to do XXX by using CoreTweet?
 
-Read the [Twitter API Documentation](https://dev.twitter.com/overview/documentation).
+- Read the [Twitter API Documentation](https://dev.twitter.com/overview/documentation).
 
 ### I need a detailed documentation.
 
-Read the [Twitter API Documentation](https://dev.twitter.com/overview/documentation).
+- Read the [Twitter API Documentation](https://dev.twitter.com/overview/documentation).
 
 ---
 
