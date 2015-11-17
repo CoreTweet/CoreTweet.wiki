@@ -38,3 +38,5 @@ will be added...
 * [Using Async Methods](Using-Async-Methods-Howto)
 
 * [Uploading Image and Video](Uploading-Image-and-Video-Howto)
+
+* [Saving and Reusing Tokens](Saving-and-Reusing-Tokens-Howto)
