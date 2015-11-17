@@ -11,4 +11,5 @@ To do this, you have several options.
 - Save ```tokens.AccessToken``` and ```tokens.AccessTokenSecret``` and use ```Tokens.Create(string, string, string, string)``` to restore the access token.
 
 - Use ```DataContractSerializer``` or other object serializers to save and restore the whole Tokens instance.
-Once you restored in the right way, your Tokens should work.
+
+Once you restored in the right way, your ```Tokens``` should work.
