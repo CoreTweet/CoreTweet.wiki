@@ -8,6 +8,14 @@ And when you want to specify parameters such as ```count```, just write like ```
 
 **You don't have to learn about CoreTweet's API; just learn about Twitter's API.**
 
+### How to do XXX by using CoreTweet?
+
+Read the Twitter API Document.
+
+### I need a detailed documentation.
+
+Read the Twitter API Document.
+
 ## (401) Unauthorized
 
 ### Is your OAuth token/secret and access token/secret correct?
