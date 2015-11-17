@@ -36,7 +36,7 @@ Here are some errors that happen often:
 
 - Double-check your token strings.
 
-- Consider getting a new OAuth token/secret.
+- Consider getting a new token/secret.
 
 #### Is your bearer token revoked? (app-only authentication)
 
