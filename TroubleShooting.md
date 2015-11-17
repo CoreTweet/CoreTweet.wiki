@@ -22,8 +22,13 @@ Read the Twitter API Document.
 
 If you have got a ```TwitterException```, it means that you had done something wrong; if not, it can be an unknown bug and please submit an issue with...
 
+- the code or raw JSON data that reproduces the bug.
+- exact error messages.
+- anything important you think.
 
-[Visit here](https://dev.twitter.com/overview/api/response-codes) for more information.
+[Visit here](https://dev.twitter.com/overview/api/response-codes) for more information about Twitter's error messages.
+
+Here are some errors that happen often:
 
 ### (401) Unauthorized
 
@@ -46,4 +51,3 @@ If you have got a ```TwitterException```, it means that you had done something w
 #### Trying to access with app-only authentication?
 
 - You might be trying to access to an endpoint which requires a user context.
-
