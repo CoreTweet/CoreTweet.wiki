@@ -62,4 +62,4 @@ Here are some errors that happen often:
 
 #### Trying to access too many times in a short time?
 
-- You have reach the [API Rate Limit](https://dev.twitter.com/rest/public/rate-limiting).
+- You have reached the [API Rate Limit](https://dev.twitter.com/rest/public/rate-limiting).
