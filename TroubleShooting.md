@@ -51,3 +51,15 @@ Here are some errors that happen often:
 #### Trying to access with app-only authentication?
 
 - You might be trying to access to an endpoint which requires a user context.
+
+#### Trying to access only with Read permission?
+
+- You might be trying to access to an endpoint which requires Write or DM permission. Visit [Twitter Application Management](https://apps.twitter.com/) and select the appropriate permission level.
+
+- You must re-obtain your access token after making a change.
+
+### (429) Too Many Requests
+
+#### Trying to access too many times in a short time?
+
+- You have reach the [API Rate Limit](https://dev.twitter.com/rest/public/rate-limiting).
