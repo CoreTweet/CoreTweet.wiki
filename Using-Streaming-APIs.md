@@ -81,14 +81,14 @@ foreach(var m in t.Streaming.Filter(track: "tea")
 ```
 
 # Using Rx in streaming #
-CoreTweet supports [Reactive Extensions](https://rx.codeplex.com/) to receiving streaming messages, without in .NET Framework 3.5.
+CoreTweet supports [Reactive Extensions](https://rx.codeplex.com/) to receive streaming messages, but in .NET Framework 3.5.
 You can use Rx version methods by adding `CoreTweet.Streaming.Reactive` to references and adding `using CoreTweet.Streaming.Reactive;` to your code.
 
 Using Rx version is the same as using IE&lt;T&gt; version, except the return type is ```IObservable<StreamingMessage>```.
 You can disconnect the stream by calling ```Dispose()``` of a instance of ```IDisposable``` returned by ```Subscribe```.
 
 ## Sample Code ##
-This code outputs following users and their tweet for 30 seconds, then disconnects.
+This code outputs following users and their tweets for 30 seconds, then disconnects.
 
 ```csharp
 // using System;
