@@ -22,9 +22,9 @@ And when you want to specify parameters such as ```count```, just write like ```
 
 If you have got a ```TwitterException```, it means that you had done something wrong in most cases; if not, it can be an unknown bug and please submit an issue with...
 
-- the code or raw JSON data that reproduces the bug.
-- exact error messages.
-- anything important you think.
+- the code or raw JSON data that reproduces the bug
+- exact error messages
+- anything important you think
 
 [Visit here](https://dev.twitter.com/overview/api/response-codes) for more information about Twitter's error messages.
 
@@ -40,13 +40,13 @@ Here are some errors that happen often:
 
 #### Is your bearer token revoked? (app-only authentication)
 
-- Use latest and valid bearer token.
+- Use the latest and valid bearer token.
 
 ### (403) Forbidden
 
 #### Are you missing required parameter?
 
-- Some endpoints have parameters which is required.
+- Some endpoints have parameters which are required.
 
 #### Trying to access with app-only authentication?
 
