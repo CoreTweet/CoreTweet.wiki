@@ -80,7 +80,7 @@ foreach(var m in t.Streaming.Filter(track: "茶")
 ```
 
 # IObservable による API アクセス #
-通常のストリーミング API のメソッド名に「AsObservable」がついたメソッドを呼び出すことで IObservable による非同期イベントストリームを取得することができます。
+.NET Framework 3.5 以外では、通常のストリーミング API のメソッド名に「AsObservable」がついたメソッドを呼び出すことで IObservable による非同期イベントストリームを取得することができます。
 これらのメソッドの戻り値は ```IObservable<StreamingMessage>``` となります。
 ```Subscribe``` 時に返される ```IDisposable``` の ```Dispose()``` を呼ぶことで切断することが出来ます。
 
