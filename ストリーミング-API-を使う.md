@@ -79,16 +79,13 @@ foreach(var m in t.Streaming.Filter(track: "茶")
     Console.WriteLine("お茶についてのツイート {0}: {1}", m.User.ScreenName, m.Text);
 ```
 
-# CoreTweet.Streaming.Reactive #
-.NET Framework 3.5 を除くすべてのプラットフォームにおいて [Reactive Extensions](https://rx.codeplex.com/) を用いたストリーミングの処理に対応しています。
-`CoreTweet.Streaming.Reactive` を参照に加え、 `using CoreTweet.Streaming.Reactive;` をコードに追加することで Rx 版のメソッドを使用できます。
-
-Rx 版のメソッドは通常のストリーミング API のメソッド名に「AsObservable」がついたものです。
-戻り値は ```IObservable<StreamingMessage>``` となります。
+# IObservable による API アクセス #
+通常のストリーミング API のメソッド名に「AsObservable」がついたメソッドを呼び出すことで IObservable による非同期イベントストリームを取得することができます。
+これらのメソッドの戻り値は ```IObservable<StreamingMessage>``` となります。
 ```Subscribe``` 時に返される ```IDisposable``` の ```Dispose()``` を呼ぶことで切断することが出来ます。
 
 ## サンプルコード ##
-このコードでは 30 秒間、フォロー中のユーザの一覧とツイートを標準出力に出力した後に切断します。
+このコードでは 30 秒間、フォロー中のユーザの一覧とツイートを標準出力に出力した後に切断します。このサンプルには Reactive Extensions を使用しています。
 
 ```csharp
 // using System;
@@ -96,7 +93,6 @@ Rx 版のメソッドは通常のストリーミング API のメソッド名に
 // using System.Threading.Tasks;
 // using CoreTweet;
 // using CoreTweet.Streaming;
-// using CoreTweet.Streaming.Reactive;
 
 var stream = t.Streaming.UserAsObservable().Publish();
 
