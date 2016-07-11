@@ -22,11 +22,6 @@ In CoreTweet, you can specify parameters using lambda expressions.
 t.Statuses.Update(status => "hello");
 ```
 
-Follow me.
-```csharp
-t.Friendships.Create(screen_name => "lambdalice");
-```
-
 View your home timeline.
 
 Most of CoreTweet's methods returning IEnumerable\<T\>, you can use LINQ methods to filter it.
@@ -39,27 +34,21 @@ The implementation of the streaming API is very simple.
 
 There is almost no differences between using the user stream and public stream.
 
-The thing you have to do is just to specify the StreamingType parameter.
-
 To use streaming, you must cast the message by the type of the message.
 
 This is good for several .NET languages that supports pattern matching(such as F#, Nemerle), not for C#.
 
 But, for C# users, you can easily check the type of messages for checking the MessageType member.
 ```csharp
-foreach(var m in t.Streaming.StartStream(StreamingType.User))
+foreach(var m in t.Streaming.User())
 {
     switch(m.MessageType)
     {
         // I think this code is still better than to specify delegates
-        // on starting stream ( StartStream(x => Show(x), null, null, null, null ...) ).
+        // on starting stream ( User(x => Show(x), null, null, null, null ...) ).
         case MessageType.Status:
             var status = (m as StatusMessage).Status;
             Console.WriteLine("{0}: {1}", status.User.ScreenName, status.Text);
-        break;
-
-        case MessageType.Disconnect:
-            Console.WriteLine("disconected");
         break;
 
         default:
@@ -68,9 +57,9 @@ foreach(var m in t.Streaming.StartStream(StreamingType.User))
 }
 ```
 
-Use StreamingParameters to receive a filtered stream.
+Use `Filter()` to receive a filtered stream.
 ```csharp
-foreach(var m in t.Streaming.StartStream(StreamingType.Filter, new StreamingParameters(track => "tea"))
+foreach(var m in t.Streaming.Filter(track => "tea"))
                     .OfType<StatusMessage>()
                     .Select(x => x.Status)
                     .Take(10))
@@ -79,7 +68,7 @@ foreach(var m in t.Streaming.StartStream(StreamingType.Filter, new StreamingPara
 
 You can also use streaming API with Reactive Extensions.
 ```csharp
-var stream = t.Streaming.StartObservableStream(StreamingType.User).Publish();
+var stream = t.Streaming.UserAsObservable().Publish();
 
 stream.OfType<FriendsMessage>()
     .Subscribe(x => Console.WriteLine("your friends: " + string.Join(", ", x)));
