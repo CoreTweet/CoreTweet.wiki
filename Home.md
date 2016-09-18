@@ -31,7 +31,7 @@ will be added...
 
 ## How-tos
 
-* [Specifying Parameters](Specifying-Pamameters-Howto)
+* [Specifying Parameters](Specifying-Parameters-Howto)
 
 * [App-only Authentication](App-only-Authentication-Howto)
 
