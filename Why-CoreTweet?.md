@@ -12,7 +12,7 @@ We are flexible to changes of Twitter API. As soon as Twitter published new API,
 
 ## This library is modern
 
-We supports
+We support
 
 * Using LINQ for most of APIs
 * Using REST APIs asynchronously with async/await
