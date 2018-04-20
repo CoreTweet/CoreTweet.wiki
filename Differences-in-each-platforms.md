@@ -28,7 +28,7 @@ Because of restrictions of each platforms, there are differences of behavior.
 - Content-Length will be omitted when doing POST request
 - ```ConnectionOptions.UserAgent``` will be ignored
 - When timeout happens, ```System.TimeoutException``` will be throwed instead of ```System.Net.WebException```
-- You can't use ```System.IO.FileInfo``` as a parameter
+- You can't use ```System.IO.FileInfo``` as a parameter.
 
 # 8.1, Windows Phone 8.1
 - ```System.Net.Http.HttpClient``` will be used,
