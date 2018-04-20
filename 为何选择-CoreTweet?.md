@@ -4,7 +4,7 @@
 
 众所周知，[Twitterizer 已经停止更新](https://github.com/Twitterizer/Twitterizer/blob/develop/README.mediawiki)， 并且 [TweetSharp 自从 2013 年十月也已停止维护](https://github.com/danielcrenna/tweetsharp/blob/master/README.md)。
 
-[LinqToTwitter](http://linqtotwitter.codeplex.com/) 是一个优秀的项目。我很喜欢，但我认为它难以使用。
+[LinqToTwitter](http://linqtotwitter.codeplex.com/) 是一个优秀的项目。我很喜欢，但我认为它对我来说难以使用。
 
 这就是我们开发 CoreTweet 的原因。
 
