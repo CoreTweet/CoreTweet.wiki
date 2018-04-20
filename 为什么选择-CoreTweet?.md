@@ -8,7 +8,7 @@
 
 所以我们开发了 CoreTweet。
 
-我们积极跟进推特 API。我们在推特发布新 API 之后快速[跟进]https://github.com/CoreTweet/CoreTweet/commit/564201594fb1e412554d0d5de8bd373f715899b2)。
+我们积极跟进推特 API。我们在推特发布新 API 之后快速[跟进](https://github.com/CoreTweet/CoreTweet/commit/564201594fb1e412554d0d5de8bd373f715899b2)。
 
 ## 这是一个现代化项目
 
