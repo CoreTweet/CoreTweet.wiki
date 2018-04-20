@@ -46,10 +46,10 @@ tokens.Statuses.Update(status => "text");
 
 ![IntelliSense](http://i.imgur.com/Au0mvYe.png)
 
-所以 **你不需要学习 CoreTweet 的 API，只需要学习 Twitter 的 API 就行了**。
+所以 **您不需要学习 CoreTweet 的 API，只需要学习 Twitter 的 API 就行了**。
 
 ## 这个项目可运行在任何地方
 
 我们现已支持 .NET 3.5 ~ 4.5、Mono 2.10 及更新版本、Windows 8 商店 app.
 
-你可以在 Windows、GNU/Linux、macOS、Windows Phone、Android、iOS， 以及 **任何有 .NET 的地方**。
+您可以在 Windows、GNU/Linux、macOS、Windows Phone、Android、iOS， 以及 **任何有 .NET 的地方**使用 CoreTweet。
