@@ -12,7 +12,7 @@ foreach(var status in apponly.Search.Tweets(q => "tea"))
     Console.WriteLine("{0}: {1}", status.User.ScreenName, status.Text);
 ```
 
-相比保存 Bearer Token 然后再使用的方式，这种方式要好很多：
+最好保存 Bearer Token 以便在之后使用：
 ```csharp
 string bearer = apponly.BearerToken;
 
