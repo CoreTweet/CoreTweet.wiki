@@ -22,34 +22,34 @@
 
 ## 这是一个简单易用的项目
 
-如您所知，在 CoreTweet 中认证一个账户是非常简单的。
+如您所知，在 CoreTweet 中认证一个账户十分简单。
 
 ```csharp
 var session = OAuth.Authorize("consumer_key", "consumer_secret");
 var tokens = OAuth.GetTokens(session, "PINCODE");
 ```
 
-And the structure of API methods is similar to the original Twitter's API.
+并且 CoreTweet 的 API 结构类似于推特原始 API。
 
 ```csharp
 // GET statuses/home_timeline
 var timeline = tokens.Statuses.HomeTimeline();
 ```
 
-Parameter specifying is very easy to write.
+指定参数十分容易。
 
 ```csharp
 tokens.Statuses.Update(status => "text");
 ```
 
-And IntelliSense helps you specifying parameters.
+还有 IntelliSense 可帮助您指定参数。
 
 ![IntelliSense](http://i.imgur.com/Au0mvYe.png)
 
-So **you don't have to learn about CoreTweet's API; just learn about Twitter's API**.
+所以 **你不需要学习 CoreTweet 的 API，只需要学习 Twitter 的 API 就行了**。
 
-## This library works everywhere
+## 这个项目可运行在任何地方
 
-We currently support .NET 3.5 ~ 4.5, Mono 2.10 and above, and Windows 8 store app.
+我们现已支持 .NET 3.5 ~ 4.5、Mono 2.10 及更新版本、Windows 8 商店 app.
 
-You can use CoreTweet in Windows, GNU/Linux, Mac OS X, Windows Phone, Android, iOS, and **everywhere .NET runs**.
+你可以在 Windows、GNU/Linux、macOS、Windows Phone、Android、iOS， 以及 **任何有 .NET 的地方**.
