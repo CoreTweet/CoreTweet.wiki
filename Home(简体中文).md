@@ -8,7 +8,7 @@
 
 ## 总览
 
-* [[Why CoreTweet?]]
+* [[为什么选择 CoreTweet?]]
 * [[Differences in each platforms]]
 
 ## 教程
