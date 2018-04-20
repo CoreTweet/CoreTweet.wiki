@@ -17,7 +17,7 @@
 
 * [[认证]]
 
-* [[Using REST APIs]]
+* [[使用 REST API]]
 
 * [[Using Streaming APIs]]
 
