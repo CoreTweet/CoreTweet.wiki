@@ -10,7 +10,7 @@
 --- | ---
 [Account](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Account.html) | 关于账号的 API
 [Application](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Application.html) | 显示 API 频率限制
-[Blocks](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Blocks.html) | 封锁或取消封锁等
+[Blocks](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Blocks.html) | 屏蔽或取消屏蔽等
 [DirectMessages](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1DirectMessages.html) | 发送/接收/删除私信
 [Favorites](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Favorites.html) | 管理您的喜爱条目
 [Friends](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Friends.html) | 显示粉丝数
@@ -30,33 +30,33 @@
 
 [请注意：如果您不明白如何指定 API 参数，请参阅[此处](Specifying-Pamameters-Howto)]
 
-### Examples
+### 示例
 
-#### Update profile banner
+#### 上传个人资料界面横幅
 
 ```csharp
 tokens.Account.UpdateProfileBanner(banner => new FileInfo("C:\path\to\your\file"));
 ```
 
-#### Block a user
+#### 屏蔽一位用户
 
 ```csharp
 tokens.Blocks.Create(screen_name => "spammer");
 ```
 
-#### Send a direct message
+#### 发送一条私信
 
 ```csharp
 tokens.DirectMessages.New(new { screen_name = "mom", text = "Is dinner ready yet?" });
 ```
 
-#### Send a new tweet
+#### 发布一条新推特
 
 ```csharp
 tokens.Statuses.Update(new { status = "Hello" });
 ```
 
-#### Upload a tweet with an image
+#### 发布一条图文并茂的推特
 
 ```csharp
 tokens.Statuses.UpdateWithMedia(status => "My dog", media => new FileInfo("C:\dog.jpg"));
