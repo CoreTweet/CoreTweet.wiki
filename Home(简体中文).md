@@ -29,10 +29,10 @@
 
 * [[指定参数]]
 
-* [App-only 认证](App-only-Authentication-Howto)
+* [[App-only 认证]]
 
-* [使用异步方法](Using-Async-Methods-Howto)
+* [[使用异步方法]]
 
 * [上传图片或视频](Uploading-Image-and-Video-Howto)
 
-* [保存和重用令牌](Saving-and-Reusing-Tokens-Howto)
+* [[保存和重用令牌]]
