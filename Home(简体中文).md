@@ -8,7 +8,7 @@
 
 ## 总览
 
-* [指定参数](Specifying-Parameters-Howto)
+* [为什么选择 CoreTweet](Specifying-Parameters-Howto)
 * [为什么选择 CoreTweet](Why CoreTweet?)
 * [[Differences in each platforms]]
 
