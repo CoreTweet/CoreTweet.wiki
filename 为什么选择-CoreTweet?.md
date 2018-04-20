@@ -1,28 +1,28 @@
-# 为什么你应该使用 CoreTweet！
+# 为什么您应该使用 CoreTweet！
 
 ## 这是一个活跃的项目
 
-众所周知，[Twitterizer 已经停止更新](https://github.com/Twitterizer/Twitterizer/blob/develop/README.mediawiki), and [TweetSharp is not maintained since Oct. 2013](https://github.com/danielcrenna/tweetsharp/blob/master/README.md).
+众所周知，[Twitterizer 已经停止更新](https://github.com/Twitterizer/Twitterizer/blob/develop/README.mediawiki)， 并且 [TweetSharp 自从 2013 年十月也已停止维护](https://github.com/danielcrenna/tweetsharp/blob/master/README.md)。
 
-[LinqToTwitter](http://linqtotwitter.codeplex.com/) is a good library. I like it but I think it is hard to use for me.
+[LinqToTwitter](http://linqtotwitter.codeplex.com/) 是一个优秀的项目。 我很喜欢，但是我认为它对于我来说太难使用了。
 
-So we have been developing CoreTweet.
+所以我们开发了 CoreTweet。
 
-We are flexible to changes of Twitter API. As soon as Twitter published new API, we [implemented it](https://github.com/CoreTweet/CoreTweet/commit/564201594fb1e412554d0d5de8bd373f715899b2).
+我们积极跟进推特 API。我们在推特发布新 API 之后快速[跟进](implemented-it)(https://github.com/CoreTweet/CoreTweet/commit/564201594fb1e412554d0d5de8bd373f715899b2)。
 
-## This library is modern
+## 这是一个现代化项目
 
-We support
+我们支持
 
-* Using LINQ for most of APIs
-* Using REST APIs asynchronously with async/await
-* Using Reactive Extensions for Twitter streaming
+* 在大部分 API 中使用 LINQ
+* 通过 async/await 异步化 REST APIs
+* 使用推特的流式响应拓展
 
-You can use most modern functions of C# for using Twitter.
+您可以利用 C# 大部分的现代函数来使用推特。
 
-## This library is easy to use
+## 这是一个简单易用的项目
 
-You know authorizing an account in CoreTweet is very simple.
+如您所知，在 CoreTweet 中认证一个账户是非常简单的。
 
 ```csharp
 var session = OAuth.Authorize("consumer_key", "consumer_secret");
