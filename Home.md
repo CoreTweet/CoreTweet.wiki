@@ -8,6 +8,7 @@ Translations are very very welcome.
 
 * [日本語 バージョンはこちら](Home(日本語))
 * [한국어 버전은 여기](Home(한국어))
+* [简体中文版本在这里](Home(简体中文))
 
 ## Introductions
 
