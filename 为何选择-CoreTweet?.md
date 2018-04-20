@@ -6,7 +6,7 @@
 
 [LinqToTwitter](http://linqtotwitter.codeplex.com/) 是一个优秀的项目。 我很喜欢，但是我认为它对于我来说太难使用了。
 
-所以我们开发了 CoreTweet。
+这就是我们开发 CoreTweet 的原因。
 
 我们积极跟进推特 API。我们在推特发布新 API 之后快速[跟进](https://github.com/CoreTweet/CoreTweet/commit/564201594fb1e412554d0d5de8bd373f715899b2)。
 
