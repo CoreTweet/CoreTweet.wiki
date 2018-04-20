@@ -26,9 +26,9 @@
 [Trends](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Trends.html) | 查看热门话题
 [Users](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Users.html) | 搜索/查看用户等
 
-And each of properties contain methods to access APIs.
+每一个属性都包含了一系列方法来访问 API。
 
-[Note: If you don't know how to specify API parameters, visit [here](Specifying-Pamameters-Howto)]
+[请注意：如果您不明白如何指定 API 参数，请参阅[此处](Specifying-Pamameters-Howto)]
 
 ### Examples
 
