@@ -13,7 +13,7 @@
 
 ## 教程
 
-* [[Quick Tutorial]]
+* [[快速上手]]
 
 * [[Authentication]]
 
