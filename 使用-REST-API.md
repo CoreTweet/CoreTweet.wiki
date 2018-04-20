@@ -22,7 +22,7 @@
 [Mutes.Users](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1MutesUsers.html) | 静音/取消静音等
 [SavedSearches](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1SavedSearches.html) | 管理已保存的搜索
 [Search](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Search.html) | 搜索一条 tweet
-[Statuses](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Statuses.html) | 发布/删除tweets等
+[Statuses](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Statuses.html) | 发布/删除 tweets 等
 [Trends](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Trends.html) | 查看热门话题
 [Users](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Users.html) | 搜索/查看用户等
 
