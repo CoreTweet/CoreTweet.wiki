@@ -52,4 +52,4 @@ tokens.Statuses.Update(status => "text");
 
 我们现已支持 .NET 3.5 ~ 4.5、Mono 2.10 及更新版本、Windows 8 商店 app.
 
-你可以在 Windows、GNU/Linux、macOS、Windows Phone、Android、iOS， 以及 **任何有 .NET 的地方**.
+你可以在 Windows、GNU/Linux、macOS、Windows Phone、Android、iOS， 以及 **任何有 .NET 的地方**。
