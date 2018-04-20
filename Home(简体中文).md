@@ -27,7 +27,7 @@
 
 ## 提示
 
-* [指定参数](Specifying-Parameters-Howto)
+* [[指定参数]]
 
 * [App-only 认证](App-only-Authentication-Howto)
 
