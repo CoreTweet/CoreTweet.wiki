@@ -2,20 +2,17 @@
 
 如果你在寻找文档，请前往 [我们的网站](http://coretweet.github.io/docs/index.html)。
 
-## Translated versions
+## 翻译版本
 
-Translations are very very welcome.
+欢迎帮助我们翻译。
 
-* [日本語 バージョンはこちら](Home(日本語))
-* [한국어 버전은 여기](Home(한국어))
-
-## Introductions
+## 总览
 
 * [[Why CoreTweet?]]
 
 * [[Differences in each platforms]]
 
-## Tutorials
+## 教程
 
 * [[Quick Tutorial]]
 
@@ -27,16 +24,16 @@ Translations are very very welcome.
 
 * [[TroubleShooting]]
 
-will be added...
+敬请期待...
 
-## How-tos
+## 提示
 
-* [Specifying Parameters](Specifying-Parameters-Howto)
+* [指定参数](Specifying-Parameters-Howto)
 
-* [App-only Authentication](App-only-Authentication-Howto)
+* [App-only 认证](App-only-Authentication-Howto)
 
-* [Using Async Methods](Using-Async-Methods-Howto)
+* [使用异步方法](Using-Async-Methods-Howto)
 
-* [Uploading Image and Video](Uploading-Image-and-Video-Howto)
+* [上传图片或视频](Uploading-Image-and-Video-Howto)
 
-* [Saving and Reusing Tokens](Saving-and-Reusing-Tokens-Howto)
+* [保存和重用令牌](Saving-and-Reusing-Tokens-Howto)
