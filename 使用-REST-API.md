@@ -1,12 +1,12 @@
-## Using REST APIs
+## 使用 REST API
 
-... is very easy.
+... 是非常容易的。
 
-### API methods
+### API 方法
 
-you will find these properties inside of Tokens class:
+在 Tokens 类中，您会找到以下属性：
 
-Property | Summary
+属性 | 简介
 --- | ---
 [Account](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Account.html) | APIs about accounts
 [Application](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Application.html) | show API rate limits
