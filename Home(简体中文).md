@@ -15,7 +15,7 @@
 
 * [[快速上手]]
 
-* [[Authentication]]
+* [[认证]]
 
 * [[Using REST APIs]]
 
