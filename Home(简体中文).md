@@ -1,6 +1,6 @@
 欢迎来到 CoreTweet 维基！
 
-如果你在寻找文档，请前往 [我们的网站](http://coretweet.github.io/docs/index.html)。
+如果您在寻找文档，请前往 [我们的网站](http://coretweet.github.io/docs/index.html)。
 
 ## 翻译版本
 
