@@ -8,23 +8,23 @@
 
 属性 | 简介
 --- | ---
-[Account](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Account.html) | APIs about accounts
-[Application](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Application.html) | show API rate limits
-[Blocks](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Blocks.html) | do/undo blocking, etc
-[DirectMessages](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1DirectMessages.html) | send/receive/delete DMs
-[Favorites](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Favorites.html) | manage your favorites
-[Friends](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Friends.html) | show following users
-[Friendships](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Friendships.html) | follow/unfollow users, etc
-[Geo](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Geo.html) | get info about places
-[Help](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Help.html) | configuration, rate limits, langs, etc
-[Lists](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Lists.html) | manage lists
-[Media](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Media.html) | upload images and videos
-[Mutes.Users](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1MutesUsers.html) | do/undo muting, etc
-[SavedSearches](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1SavedSearches.html) | manage saved search queries
-[Search](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Search.html) | do searching tweets
-[Statuses](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Statuses.html) | update/delete tweets, etc
-[Trends](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Trends.html) | check trending topics
-[Users](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Users.html) | show/search users, etc
+[Account](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Account.html) | 关于账号的 API
+[Application](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Application.html) | 显示 API 频率限制
+[Blocks](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Blocks.html) | 封锁或取消封锁等
+[DirectMessages](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1DirectMessages.html) | 发送/接收/删除私信
+[Favorites](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Favorites.html) | 管理您的喜爱条目
+[Friends](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Friends.html) | 显示粉丝数
+[Friendships](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Friendships.html) | 关注/取关用户等
+[Geo](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Geo.html) | 获取位置的信息
+[Help](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Help.html) | 配置、频率上限、语言等
+[Lists](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Lists.html) | 管理列表
+[Media](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Media.html) | 上传图像或视频
+[Mutes.Users](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1MutesUsers.html) | 静音/取消静音等
+[SavedSearches](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1SavedSearches.html) | 管理已保存的搜索
+[Search](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Search.html) | 搜索一条 tweet
+[Statuses](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Statuses.html) | 发布/删除tweets等
+[Trends](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Trends.html) | 查看热门话题
+[Users](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Users.html) | 搜索/查看用户等
 
 And each of properties contain methods to access APIs.
 
