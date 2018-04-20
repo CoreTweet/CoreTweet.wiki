@@ -19,7 +19,7 @@
 
 * [[使用 REST API]]
 
-* [[Using Streaming APIs]]
+* [[使用流式 API]]
 
 * [[TroubleShooting]]
 
