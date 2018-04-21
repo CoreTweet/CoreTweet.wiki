@@ -30,7 +30,7 @@
 	- [UserWithheldMessage](http://coretweet.github.io/docs/classCoreTweet_1_1Streaming_1_1UserWithheldMessage.html)
 - Disconnect
 	- [因为某些原因，流将被断开](https://dev.twitter.com/docs/streaming-apis/messages#Disconnect_messages_disconnect)
-	- 此信息意味着推特注意到断开的原因。您可以在不收到此消息的情况下断开，如：连接问题。
+	- 此信息意味着推特注意到断开的原因。如果您在没有收到此信息的情况下断开，这意味着可能是连接出现了问题。
 	- [DisconnectMessage](http://coretweet.github.io/docs/classCoreTweet_1_1Streaming_1_1DisconnectMessage.html)
 - Warning
 	- [警告当前连接状态](https://dev.twitter.com/docs/streaming-apis/messages#Stall_warnings_warning)
