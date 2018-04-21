@@ -1,4 +1,4 @@
-在 CoreTweet中，app-only 认证并不难，只需使用 ```OAuth2Token``` 来代替 ```Tokens``` 的位置即可。
+在 CoreTweet中，app-only 认证并不难，只需使用 ```OAuth2Token``` 来代替 ```Tokens``` 即可。
 
 您可以如以下简单的代码一般认证 app-only 令牌：
 
