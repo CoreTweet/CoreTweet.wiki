@@ -10,7 +10,7 @@
 
 ## 收取消息 ##
 每个方法的类型都是 ```IEnumerable<StreamingMessage>```。
-```StreamingMessage``` 被用于代表一条在流中收取的消息。
+```StreamingMessage``` 代表一条在流中收取的消息。
 ```MessageType``` property shows which type of message this is and can be cast this instance to.
 
 - DeleteStatus
