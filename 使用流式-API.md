@@ -9,7 +9,7 @@
 - Firehose: [GET statuses/firehose](https://dev.twitter.com/docs/api/1.1/get/statuses/firehose)
 
 ## 收取消息 ##
-每个方法的类型是 ```IEnumerable<StreamingMessage>```。
+每个方法的类型都是 ```IEnumerable<StreamingMessage>```。
 ```StreamingMessage``` 被用于代表一条在流中收取的消息。
 ```MessageType``` property shows which type of message this is and can be cast this instance to.
 
