@@ -11,7 +11,7 @@
 ## 收取消息 ##
 每个方法的类型都是 ```IEnumerable<StreamingMessage>```。
 ```StreamingMessage``` 代表一条在流中收取的消息。
-```MessageType``` property shows which type of message this is and can be cast this instance to.
+您可由 ```MessageType``` 属性知晓此消息的类型，以及此实例可以被转换为什么。
 
 - DeleteStatus
 	- [推文已被删除](https://dev.twitter.com/docs/streaming-apis/messages#Status_deletion_notices_delete)
