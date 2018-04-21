@@ -58,7 +58,7 @@
 	- [URI that is used to modify Site Streams connection](https://dev.twitter.com/docs/streaming-apis/messages#Control_messages_control)
 	- [ControlMessage](http://coretweet.github.io/docs/classCoreTweet_1_1Streaming_1_1ControlMessage.html)
 - UserDelete
-	- User is deleted (This message is not in official documents)
+	- 用户已被删除（官方文档未提到此类消息）
 	- [UserMessage](http://coretweet.github.io/docs/classCoreTweet_1_1Streaming_1_1UserMessage.html)
 - RawJson
 	- Unknown message
