@@ -61,7 +61,7 @@
 	- 用户已被删除（官方文档未提到此类消息）
 	- [UserMessage](http://coretweet.github.io/docs/classCoreTweet_1_1Streaming_1_1UserMessage.html)
 - RawJson
-	- Unknown message
+	- 此消息类型尚不明确
 	- [RawJsonMessage](http://coretweet.github.io/docs/classCoreTweet_1_1Streaming_1_1RawJsonMessage.html)
 
 ## 示例代码 ##
