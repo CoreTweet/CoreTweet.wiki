@@ -29,7 +29,7 @@
 	- [用户已被 geographical 条件所扣留](https://dev.twitter.com/docs/streaming-apis/messages#user_withheld)
 	- [UserWithheldMessage](http://coretweet.github.io/docs/classCoreTweet_1_1Streaming_1_1UserWithheldMessage.html)
 - Disconnect
-	- [因为某些原因，流会被断开](https://dev.twitter.com/docs/streaming-apis/messages#Disconnect_messages_disconnect)
+	- [因为某些原因，流将被断开](https://dev.twitter.com/docs/streaming-apis/messages#Disconnect_messages_disconnect)
 	- 此信息意味着推特注意到断开的原因。您可以在不收到此消息的情况下断开，如：连接问题。
 	- [DisconnectMessage](http://coretweet.github.io/docs/classCoreTweet_1_1Streaming_1_1DisconnectMessage.html)
 - Warning
