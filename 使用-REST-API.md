@@ -50,13 +50,13 @@ tokens.Blocks.Create(screen_name => "spammer");
 tokens.DirectMessages.New(new { screen_name = "mom", text = "Is dinner ready yet?" });
 ```
 
-#### 发布一条新推特
+#### 发布一条新推文
 
 ```csharp
 tokens.Statuses.Update(new { status = "Hello" });
 ```
 
-#### 发布一条图文并茂的推特
+#### 发布一条带有图片的推文
 
 ```csharp
 tokens.Statuses.UpdateWithMedia(status => "My dog", media => new FileInfo("C:\dog.jpg"));
