@@ -2,11 +2,11 @@
 You can connect to the streaming API by `Tokens.Streaming`.
 [StreamingApi](http://coretweet.github.io/docs/classCoreTweet_1_1Streaming_1_1StreamingApi.html) class has methods corresponding to following APIs
 
-- User: [GET user](https://dev.twitter.com/docs/api/1.1/get/user)
-- Site: [GET site](https://dev.twitter.com/docs/api/1.1/get/site)
 - Filter: [POST statuses/filter](https://dev.twitter.com/docs/api/1.1/post/statuses/filter) (CoreTweet uses GET for this)
 - Sample: [GET statuses/sample](https://dev.twitter.com/docs/api/1.1/get/statuses/sample)
 - Firehose: [GET statuses/firehose](https://dev.twitter.com/docs/api/1.1/get/statuses/firehose)
+- ~User: [GET user](https://dev.twitter.com/docs/api/1.1/get/user)~ (Obsolete)
+- ~Site: [GET site](https://dev.twitter.com/docs/api/1.1/get/site)~ (Obsolete)
 
 ## Receiving Messages ##
 The type of each method is ```IEnumerable<StreamingMessage>```.
@@ -89,6 +89,7 @@ You can disconnect the stream by calling ```Dispose()``` of a instance of ```IDi
 
 ## Sample Code ##
 This code outputs following users and their tweets for 30 seconds, then disconnects.
+*(This code is no longer working because it is using an obsolete endpoint called User Stream.)*
 
 ```csharp
 // using System;
