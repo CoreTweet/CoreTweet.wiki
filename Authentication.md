@@ -73,7 +73,7 @@ A request token proves your identity (as a person) *while you are requesting an 
 
 Once you have obtained the access token, you have to forget about the request token, and if you want to login to another Twitter account, you have to create a new one.
 
-The OAuth verifier (the thing you pass to ```oauthSession.GetTokens```) is only used to obtain the access token from the request token, so you have to forget about it too.
+The OAuth verifier (the thing you pass to ```session.GetTokens```, aka pin code) is only used to obtain the access token from the request token, so you have to forget about it too.
 
 (This is why we call it a "session".)
 
