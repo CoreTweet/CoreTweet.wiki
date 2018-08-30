@@ -1,8 +1,8 @@
 `Tokens.Streaming` からストリーミング API にアクセスすることができます。
 [StreamingApi](http://coretweet.github.io/docs/classCoreTweet_1_1Streaming_1_1StreamingApi.html) クラスのメソッドは以下の API に対応します。
 
-- User: [GET user](https://dev.twitter.com/docs/api/1.1/get/user)
-- Site: [GET site](https://dev.twitter.com/docs/api/1.1/get/site)
+- ~User: [GET user](https://dev.twitter.com/docs/api/1.1/get/user)~（廃止されました）
+- ~Site: [GET site](https://dev.twitter.com/docs/api/1.1/get/site)~（廃止されました）
 - Filter: [POST statuses/filter](https://dev.twitter.com/docs/api/1.1/post/statuses/filter)（CoreTweet では GET メソッドでリクエストします）
 - Sample: [GET statuses/sample](https://dev.twitter.com/docs/api/1.1/get/statuses/sample)
 - Firehose: [GET statuses/firehose](https://dev.twitter.com/docs/api/1.1/get/statuses/firehose)
@@ -86,6 +86,7 @@ foreach(var m in t.Streaming.Filter(track: "茶")
 
 ## サンプルコード ##
 このコードでは 30 秒間、フォロー中のユーザの一覧とツイートを標準出力に出力した後に切断します。このサンプルには Reactive Extensions を使用しています。
+*（User Streamは廃止されたため、このサンプルコードはもはや動作しません。）*
 
 ```csharp
 // using System;
