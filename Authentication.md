@@ -79,4 +79,4 @@ The OAuth verifier (the thing you pass to ```session.GetTokens```, aka pin code)
 
 ---
 
-See also: https://dev.twitter.com/web/sign-in/implementing
+See also: https://developer.twitter.com/en/docs/twitter-for-websites/log-in-with-twitter/guides/implementing-sign-in-with-twitter
