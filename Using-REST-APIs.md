@@ -26,9 +26,9 @@ Property | Summary
 [Trends](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Trends.html) | check trending topics
 [Users](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Users.html) | show/search users, etc
 
-And each of properties contain methods to access APIs.
+And each of properties contains methods to access APIs.
 
-[Note: If you don't know how to specify API parameters, visit [here](Specifying-Pamameters-Howto)]
+[Note: If you don't know how to specify API parameters, visit [here](Specifying-Parameters-Howto)]
 
 ### Examples
 
