@@ -1,8 +1,8 @@
 ## How to use CoreTweet APIs?
 
-Since CoreTweet API is a map of Twitter API, you should read [Twitter API Documentation](https://dev.twitter.com/overview/documentation) to use CoreTweet.
+Since CoreTweet API is a map of Twitter API, you should read [Twitter API Documentation](https://developer.twitter.com/overview/documentation) to use CoreTweet.
 
-For example, when you want to request [GET statuses/home_timeline](https://dev.twitter.com/rest/reference/get/statuses/home_timeline), just call [Tokens.Statuses.HomeTimeline](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Statuses.html#a3e917ac55bdae5ff6e3d03cc021e0e95).
+For example, when you want to request [GET statuses/home_timeline](https://developer.twitter.com/en/docs/twitter-api/v1/tweets/timelines/api-reference/get-statuses-home_timeline), just call [Tokens.Statuses.HomeTimeline](http://coretweet.github.io/docs/classCoreTweet_1_1Rest_1_1Statuses.html#a3e917ac55bdae5ff6e3d03cc021e0e95).
 
 And when you want to specify parameters such as ```count```, just write like ```Tokens.Statuses.HomeTimeline(count => 30)``` or [its kind](https://github.com/CoreTweet/CoreTweet/wiki/Specifying-Pamameters-Howto).
 
@@ -10,11 +10,11 @@ And when you want to specify parameters such as ```count```, just write like ```
 
 ### How to do XXX by using CoreTweet?
 
-- Read the [Twitter API Documentation](https://dev.twitter.com/overview/documentation).
+- Read the [Twitter API Documentation](https://developer.twitter.com/overview/documentation).
 
 ### I need a detailed documentation.
 
-- Read the [Twitter API Documentation](https://dev.twitter.com/overview/documentation).
+- Read the [Twitter API Documentation](https://developer.twitter.com/overview/documentation).
 
 ---
 
@@ -26,7 +26,7 @@ If you have got a ```TwitterException```, it means that you had done something w
 - exact error messages
 - anything important you think
 
-[Visit here](https://dev.twitter.com/overview/api/response-codes) for more information about Twitter's error messages.
+[Visit here](https://developer.twitter.com/en/support/twitter-api/error-troubleshooting) for more information about Twitter's error messages.
 
 Here are some errors that happen often:
 
@@ -54,7 +54,7 @@ Here are some errors that happen often:
 
 #### Trying to access only with Read permission?
 
-- You might be trying to access to an endpoint which requires Write or DM permission. Visit [Twitter Application Management](https://apps.twitter.com/) and select the appropriate permission level.
+- You might be trying to access to an endpoint which requires Write or Direct Message permission. Visit [Twitter Application Management](https://developer.twitter.com/en/apps) and select the appropriate permission level.
 
 - You must re-obtain your access token after making a change.
 
@@ -62,4 +62,4 @@ Here are some errors that happen often:
 
 #### Trying to access too many times in a short time?
 
-- You have reached the [API Rate Limit](https://dev.twitter.com/rest/public/rate-limiting).
+- You have reached the [API Rate Limit](https://developer.twitter.com/en/docs/rate-limits).
