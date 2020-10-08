@@ -4,8 +4,6 @@ In CoreTweet, authentication is very easy.
 
 ### 1. Make sure your consumer key and consumer secret are ready.
 
-Do you know what is the consumer key? if don't, visit [here](http://www.techbusy.org/what-is-twitter-oauth-consumer-key-and-secret-key/)
-
 ### 2. Authorize your app
 
 How to authorize my application? Use ```OAuth.Authorize``` to do it.
